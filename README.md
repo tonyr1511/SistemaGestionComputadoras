@@ -54,19 +54,19 @@ El programa muestra:
 
 ### 1. Menú principal
 
-
+![Menú principal](SistemaGestionComputadoras/capturas/01-menu-principal.png)
 
 ### 2. Lista de computadoras registradas
 
+![Lista de computadoras](SistemaGestionComputadoras/capturas/02-lista-computadoras.png)
 
+### 3. Asignación de computadora
 
-### 3. Asignación y liberación de computadoras
-
-
+![Asignación de computadora](SistemaGestionComputadoras/capturas/03-asignacion-computadora.png)
 
 ### 4. Reporte de daño y reparación
 
-
+![Reporte de daño y reparación](SistemaGestionComputadoras/capturas/04-reporte-daño-y-reparacion.png)
 
 ## Archivo fuente
 
@@ -76,5 +76,3 @@ El código fuente del proyecto se encuentra en el archivo `SistemaGestionComputa
 
 - Lenguaje de programación C++.
 - Microsoft Visual Studio Community.
-
-##
